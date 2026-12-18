@@ -10,7 +10,15 @@
 
 ## 👋 Hey, I’m Soumyadip
 
-I’m a CS student at KIIT (’27) and a former Dell Technologies intern. My favorite part of engineering is figuring out **why something doesn’t work**. At Dell that meant backend performance and cache correctness. At home it might mean timing a Rust compressor or figuring out why an LLM suddenly sounds better but gets more answers wrong. Away from the keyboard, I’m usually up for basketball.
+I’m a CS student at KIIT (’27). My favorite part of engineering is figuring out **why something doesn’t work**, whether that means timing a Rust compressor or finding out why an LLM sounds better but gets more answers wrong. Away from the keyboard, I’m usually up for basketball.
+
+## 💼 Experience
+
+**Dell Technologies · Software Engineering Intern** &nbsp; `Bengaluru · 2026`
+
+- Improved backend performance by batching Redis operations and updating cached data incrementally.
+- Traced a stale-cache bug and fixed how cached data was updated.
+- Worked on centralizing service configuration with Spring Cloud Config.
 
 ## 🧪 From the workbench
 
