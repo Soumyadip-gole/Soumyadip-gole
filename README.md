@@ -1,77 +1,30 @@
-<div align="center">
-
 # Soumyadip Gole
 
-**Backend Engineer · Systems Thinker · CS Undergrad @ KIIT '27**
+**Software & systems · Applied AI · Computer Science at KIIT ’27**
 
-Java · Spring Boot · Rust · PostgreSQL · Distributed Systems
+I like figuring out why things don’t work. That’s taken me from backend development at Dell Technologies to writing a compressor in Rust and testing what an LLM gains, and loses, from fine-tuning.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumyadip-gole-764332240/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Soumyadip22)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:soumyadipgole201@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Soumyadip-gole)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/soumyadip-gole-764332240/) · [LeetCode](https://leetcode.com/u/Soumyadip22/) · [Hugging Face](https://huggingface.co/Soumyadip22)
 
 ---
 
-I build backend systems that are **correct under load and honest about failure**. My work sits at the intersection of API design, concurrency, and system internals — I care about how things actually work, not just that they work.
+## Selected projects
 
-Currently incoming **Software Engineering Intern @ Dell Technologies** (ITDP, Bangalore).
+**[ShakeLLMpeare](https://github.com/Soumyadip-gole/ShakeLLMpeare)** · Fine-tuned Qwen3-4B to answer in Shakespearean English. I compared prompting and several LoRA training setups, scoring style and factual correctness separately. The most Shakespearean model wasn’t the most accurate.  
+[Try the demo](https://huggingface.co/spaces/Soumyadip22/ShakeLLMpeare) · [Model and adapters](https://huggingface.co/Soumyadip22/ShakeLLMpeare-Qwen3-4B) · [Dataset](https://huggingface.co/datasets/Soumyadip22/Shakespearean-QA)
 
----
+**[ZIPrs](https://github.com/Soumyadip-gole/Multi-threaded-Huffman)** · A Rust Huffman encoder and decoder with a custom binary format and parallel processing across files. In a release-build test on eight text files (4 GB total), encoding took about 192 seconds on one thread and 39 seconds on eight.
 
-## Tech Stack
+**[DevPilot](https://github.com/Soumyadip-gole/DevPilot)** · A terminal-based coding agent built with Python and Gemini. I built it to learn how a model selects tools and uses their results to decide what to do next.
 
-**Languages**
+**[Hive](https://github.com/Soumyadip-gole/Hive)** · An early Java systems project. The TCP coordinator handles concurrent agents and two-way messaging today; resource scheduling is still on the roadmap.
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+## Experience & highlights
 
-**Backend & Databases**
+- **Dell Technologies** · Former software engineering intern. Worked on backend performance and cache correctness.
+- **JPMorganChase Code for Good 2025** · Built a backend for an NGO workflow as part of a team.
+- **Tech4Change at CINE 2026** · Our team placed first with RouteMind, a navigation prototype for pilgrims in Odisha.
+- **Open source** · [Hyperswitch PR #11266](https://github.com/juspay/hyperswitch/pull/11266), a fix to invalidate payout tokens after processing.
+- **Problem solving** · I practice algorithms on [LeetCode](https://leetcode.com/u/Soumyadip22/) and earned the 2026 annual badge.
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-
-**Infrastructure & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## Problem Solving
-
-<div align="center">
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Soumyadip22?theme=dark&font=JetBrains%20Mono&ext=heatmap)
-
-**600+ problems · Contest Rating ~1850 · Top 6%**
-
-Focus areas: Dynamic Programming · Graphs & Trees · Greedy · Concurrency
-
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Streak](https://streak-stats.demolab.com?user=Soumyadip-gole&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D)
-
-</div>
-
----
-
-<div align="center">
-
-*Make it work. Make it right. Make it fast.*
-
-</div>
+**Tools I reach for:** Java, Spring Boot, PostgreSQL and Redis for backend work; Rust for systems experiments; Python and Hugging Face for applied AI.
