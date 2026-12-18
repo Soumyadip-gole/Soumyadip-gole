@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="title desc">
+  <title id="title">Soumyadip Gole</title>
+  <desc id="desc">A terminal-inspired banner: backend, systems, and applied AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101728"/><stop offset="1" stop-color="#211739"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="218" rx="19" fill="url(#bg)" stroke="#635497" stroke-width="2"/>
+  <path d="M2 43h856" stroke="#5d527d"/>
+  <circle cx="27" cy="23" r="5" fill="#fda4af"/><circle cx="45" cy="23" r="5" fill="#fde68a"/><circle cx="63" cy="23" r="5" fill="#86efac"/>
+  <text x="88" y="28" fill="#ddd6fe" font-family="monospace" font-size="13">~/soumyadip</text>
+  <g font-family="monospace">
+    <text x="34" y="84" fill="#99f6e4" font-size="19">$ whoami</text>
+    <text x="34" y="135" fill="#f8fafc" font-size="47" font-weight="bold">Soumyadip Gole</text>
+    <text x="35" y="180" fill="#ddd6fe" font-size="21">Backend / Systems / Applied AI</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M597 133h33l15-22 23 48 21-64 16 38h54" stroke="#99f6e4"/>
+    <rect x="587" y="84" width="211" height="90" rx="13" stroke="#635497"/>
+    <path d="M729 105h46m-26 48h26" stroke="#a78bfa" opacity=".8"/>
+  </g>
+  <circle cx="759" cy="133" r="4" fill="#99f6e4"/>
+</svg>
