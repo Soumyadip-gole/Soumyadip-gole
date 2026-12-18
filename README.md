@@ -34,7 +34,7 @@ A coordinator and concurrent agents that talk over raw TCP. The messaging works 
 | **Knight** | **1,877** | **Top 5.51%** | **884** |
 
 226 easy · 516 medium · **142 hard** · 2026 annual badge  
-<sub>December 2026 snapshot · <a href="https://leetcode.com/u/Soumyadip22/">Current profile →</a></sub>
+<sub>December 2026 snapshot · <a href="https://leetcode.com/u/Soumyadip22/">Current LeetCode profile →</a> · <a href="https://codolio.com/profile/Soumyadip">Codolio →</a></sub>
 
 ## 🤝 Built with others
 
