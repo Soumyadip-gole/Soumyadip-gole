@@ -10,9 +10,11 @@
 
 ## 👋 Hey, I’m Soumyadip
 
-I’m a CS student at KIIT (’27). My favorite part of engineering is figuring out **why something doesn’t work**, whether that means timing a Rust compressor or finding out why an LLM sounds better but gets more answers wrong. Away from the keyboard, I’m usually up for basketball.
+I study computer science at KIIT (’27). I like working on backend systems and tinkering with Rust and language models. Outside of coding, I play basketball.
 
 ## 💼 Experience
+
+**Amazon · Incoming Software Development Engineer Intern**
 
 **Dell Technologies · Software Engineering Intern** &nbsp; `Bengaluru · 2026`
 
